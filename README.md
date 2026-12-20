@@ -10,20 +10,20 @@ Get the files from [Releases](../../releases/latest):
 
 | System | File |
 |---|---|
-| Linux | `Snowden-Fetch-3.4.0-x86_64.AppImage` |
-| Windows 10/11 | `Snowden-Fetch-3.4.0-windows-x64.zip` |
+| Linux | `Snowden-Fetch-3.4.1-x86_64.AppImage` |
+| Windows 10/11 | `Snowden-Fetch-3.4.1-windows-x64.zip` |
 
 Each file has a `.sha256` file for verification.
 
 ## Run on Linux
 
 ```
-sha256sum -c Snowden-Fetch-3.4.0-x86_64.AppImage.sha256
-chmod +x Snowden-Fetch-3.4.0-x86_64.AppImage
-./Snowden-Fetch-3.4.0-x86_64.AppImage
+sha256sum -c Snowden-Fetch-3.4.1-x86_64.AppImage.sha256
+chmod +x Snowden-Fetch-3.4.1-x86_64.AppImage
+./Snowden-Fetch-3.4.1-x86_64.AppImage
 ```
 
-No FUSE? Use `./Snowden-Fetch-3.4.0-x86_64.AppImage --appimage-extract-and-run`.
+No FUSE? Use `./Snowden-Fetch-3.4.1-x86_64.AppImage --appimage-extract-and-run`.
 
 ## Run on Windows
 
