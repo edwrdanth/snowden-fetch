@@ -10,20 +10,20 @@ Get the files from [Releases](../../releases/latest):
 
 | System | File |
 |---|---|
-| Linux | `Snowden-Fetch-3.4.2-x86_64.AppImage` |
-| Windows 10/11 | `Snowden-Fetch-3.4.2-windows-x64.zip` |
+| Linux | `Snowden-Fetch-3.5.0-x86_64.AppImage` |
+| Windows 10/11 | `Snowden-Fetch-3.5.0-windows-x64.zip` |
 
 Each file has a `.sha256` file for verification.
 
 ## Run on Linux
 
 ```
-sha256sum -c Snowden-Fetch-3.4.2-x86_64.AppImage.sha256
-chmod +x Snowden-Fetch-3.4.2-x86_64.AppImage
-./Snowden-Fetch-3.4.2-x86_64.AppImage
+sha256sum -c Snowden-Fetch-3.5.0-x86_64.AppImage.sha256
+chmod +x Snowden-Fetch-3.5.0-x86_64.AppImage
+./Snowden-Fetch-3.5.0-x86_64.AppImage
 ```
 
-No FUSE? Use `./Snowden-Fetch-3.4.2-x86_64.AppImage --appimage-extract-and-run`.
+No FUSE? Use `./Snowden-Fetch-3.5.0-x86_64.AppImage --appimage-extract-and-run`.
 
 ## Run on Windows
 
@@ -34,6 +34,15 @@ No FUSE? Use `./Snowden-Fetch-3.4.2-x86_64.AppImage --appimage-extract-and-run`.
 ## First launch
 
 Open **Komponen > Siapkan komponen**. The app downloads FFmpeg, ffprobe, and Deno from their official release URLs and checks their SHA256 checksums.
+
+## Updates
+
+From 3.5.0 the app updates itself. On start it asks GitHub for the latest release. If there is a newer one, click **Perbarui sekarang**: it downloads, checks the SHA256, closes for a moment, and opens again. Nothing is downloaded before that click, and a running queue is never interrupted.
+
+- On 3.4.2 or older, download the new version by hand one last time.
+- Keep the app in a folder you can write to, such as Documents.
+- On Linux the file keeps its current name, so shortcuts still work.
+- Set `SNOWDEN_NO_UPDATE=1` to turn the check off.
 
 ## Notes
 
